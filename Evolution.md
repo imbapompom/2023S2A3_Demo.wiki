@@ -9,11 +9,12 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 ### Demo
 
-![Demo 1](images/demo1.gif)
+![demo1](https://github.com/imbapompom/2023S2A3_Demo/assets/49378848/665b6962-efd4-4604-8e04-6b9754e6f745)
+
 
 #### Competition results: Games - 0-0-60 | Percentile - 0%
 
-![Demo 1](images/standing1.png)
+![standing1](https://github.com/imbapompom/2023S2A3_Demo/assets/49378848/adcc1f2a-54d8-4ce3-b1e3-8c1f3843a9ef)
 
 #### Strategy summary
 
