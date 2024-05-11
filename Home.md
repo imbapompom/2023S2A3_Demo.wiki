@@ -13,6 +13,7 @@ This Wiki can be used as external documentation to the project.
 4. [Conclusions and Reflections](Conclusions-and-Reflections.md)
 
 
+![VideoToGif_GIF_6](https://github.com/imbapompom/2023S2A3_Demo/assets/49378848/702a1362-f9c3-4493-9625-f5e355a65d79)
 
 You can structure your wiki pages in many different sections and styles. The above is just one example based on submissions that got a good grade in previous years :)
 
